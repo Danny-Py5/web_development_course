@@ -4,34 +4,37 @@ body {
 table {
   border-collapse: collapse;
 }
-table caption {
+caption {
   caption-side: top;
   padding: 1rem;
-  background-color: #03edaf3e;
-  border: 2px solid #dcdcdcca;
-  /* border-bottom: none; */
+  border: 2px solid #0000001e;
+  border-bottom: none;
+  background-color: #00ffc335;
+  font-weight: bold;
 }
 th,
 td {
-  text-align: left;
   padding: 1rem;
+  text-align: left;
 }
 th {
-  background-color: #00ff002f;
+  background-color: #1eff004f;
 }
 tr {
-  border: 2px solid #dcdcdcca;
-  background-color: rgba(0, 255, 0, 0.104);
+  border: 2px solid #0000001e;
+  background-color: #33ff0023;
   transition: 0.25s;
 }
 
-tr:nth-child(2) {
-  background-color: #00ff3336;
+tr:nth-child(1) {
+  background-color: #00ff1a08;
 }
-tr:nth-child(4) {
-  background-color: #00ff3336;
+tr:nth-child(3) {
+  background-color: #00ff1a08;
 }
-
+/* tfoot tr {
+  background-color: #00ff1a08;
+} */
 tr:hover {
-  background-color: rgba(0, 255, 0, 0.321);
+  background-color: #00ff2a3d;
 }
