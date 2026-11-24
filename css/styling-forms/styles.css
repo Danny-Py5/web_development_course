@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+body {
+  font: 1.5rem sans-serif;
+}
+form {
+  padding: 1rem;
+  background-color: rgba(145, 255, 255, 0.334);
+  max-width: 600px;
+  margin: auto;
+}
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+::placeholder {
+  color: rgb(0, 62, 65);
+  /* font-size: 5px; */
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  font-size: 1.2rem;
+}
+
+input,
+textarea {
+  padding: 1rem;
+  border-radius: 8px;
+  /* border: 2px solid grey; */
+  border: none;
+  width: 100%;
+  color: grey;
+}
+textarea {
+  resize: both;
+}
+input:focus,
+textarea:focus {
+  outline: 2px solid rgb(0, 174, 190);
+  /* outline-offset: 10px; */
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  margin-top: 10px;
+  border-radius: 8px;
+  background-color: cyan;
+  transition: 0.25s;
+  /* color: white; */
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00ffffb1;
+}
+button:active {
+  background-color: #00ffff7c;
+}
+
+select {
+  border: none;
+  background-color: rgb(236, 236, 236);
+  padding: 1rem;
+  border-radius: 1rem;
+  color: rgb(0, 62, 65);
+}
+select:focus {
+  outline: 2px solid rgb(0, 174, 190);
+}
+/* option {
+  color: red;
+  background-color: blue;
+} */
