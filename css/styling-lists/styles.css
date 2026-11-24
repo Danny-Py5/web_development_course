@@ -1,0 +1,17 @@
+body {
+  font: 2rem sans-serif;
+}
+ol {
+  list-style-type: none;
+  padding: 0;
+  /* list-style-image: url("./images/check-icon.png"); */
+}
+
+ul {
+  list-style-type: disc;
+  list-style-position: outside;
+  /* text-align: left; */
+  /* color: red; */
+  /* list-style-image: url("./images/check-icon.png"); */
+  /* list-style: disc outside url("./images/check-icon.png"); */
+}
