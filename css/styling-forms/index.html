@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styling Forms</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font: 1rem sans-serif;
+        color: #222222;
+        font-size: 1.5rem;
+        padding-top: 2rem;
+      }
+      form {
+        background-color: rgba(237, 251, 255, 0.862);
+        padding: 1rem;
+        width: 80%;
+        margin: auto;
+      }
+      input::placeholder {
+        font-size: 1.2rem;
+        color: rgb(0, 106, 103);
+      }
+      textarea::placeholder {
+        font-size: 1.2rem;
+        color: rgb(0, 106, 103);
+      }
+      label {
+        display: block;
+        color: rgb(0, 52, 50);
+        margin-bottom: 8px;
+        margin-top: 8px;
+        font-weight: bold;
+        opacity: 0.7;
+      }
+      input,
+      button,
+      textarea,
+      select {
+        font: inherit;
+        color: grey;
+      }
+      input,
+      textarea {
+        padding: 8px;
+        /* border: 2px solid rgb(208, 207, 207); */
+        border: none;
+        background-color: #ffffff;
+        border-radius: 0.5rem;
+        margin-bottom: 8px;
+        width: 100%;
+        box-shadow: 0 5px 10px rgba(175, 175, 175, 0.16);
+      }
+      input:focus,
+      textarea:focus {
+        outline: 2px solid rgb(0, 255, 247);
+      }
+      button {
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        border: none;
+        background-color: rgb(0, 187, 184);
+        transition: 0.25s;
+        color: white;
+      }
+      button:hover {
+        /* opacity: 0.7; */
+        background-color: #00bbb896;
+        box-shadow: 0 5px 10px rgba(19, 17, 17, 0.149);
+      }
+      button:active {
+        background-color: rgba(0, 187, 184, 0.416);
+      }
+      select {
+        background-color: rgb(239, 239, 239);
+        padding: 0.5rem;
+        border-radius: 1rem;
+        border: none;
+        color: rgb(0, 113, 128);
+      }
+      select:focus {
+        outline: 2px solid rgb(0, 136, 131);
+      }
+      /* option {
+        color: red;
+        background-color: blue;
+      } */
+    </style>
+  </head>
+  <body>
+    <form action="https://examplebackend.com">
+      <label for="name">Name:</label>
+
+      <input
+        name="username"
+        placeholder="Enter your name"
+        type="text"
+        required
+        id="name"
+      />
+
+      <label for="email">Email:</label>
+
+      <input
+        name="email"
+        placeholder="Enter your email"
+        type=""
+        required
+        id="email"
+      />
+
+      <input
+        placeholder="Enter your Password"
+        name="password"
+        type="password"
+        id="password"
+      />
+
+      <label for="userAge">Age:</label>
+      <input
+        name="userAge"
+        type="number"
+        placeholder="Input your age"
+        id="userAge"
+      />
+
+      <label for="date">Pick a Date:</label>
+      <input name="date" type="date" id="date" />
+
+      <label for="">Pick a date and time</label>
+      <input name="datetime" type="datetime-local" />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Clear form</button>
+
+      <label for="message">Message</label>
+      <textarea
+        name="message"
+        placeholder="Write your message here across multiple lines"
+        rows="10"
+        cols="30"
+        id="message"
+      ></textarea>
+
+      <label for="country">Select country:</label>
+      <!-- A dropdown with selected option -->
+      <select name="country" id="country">
+        <option value="canada">Canada</option>
+        <option value="america">America</option>
+        <option value="nigeria" selected>Nigeria</option>
+      </select>
+
+      <label for="country2">Select second Country:</label>
+      <!-- A dropdown with disabled option -->
+      <select name="country2" id="country2">
+        <option value="canada">Canada</option>
+        <option value="america">America</option>
+        <option value="nigeria" disabled>Nigeria</option>
+      </select>
+
+      <!-- A dropdown with disabled options -->
+      <label for="country3">Select third country:</label>
+      <select name="country3" id="country3">
+        <option value="canada">Canada</option>
+        <option value="america" disabled>America</option>
+        <option value="nigeria" disabled>Nigeria</option>
+      </select>
+    </form>
+  </body>
+</html>
