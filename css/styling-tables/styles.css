@@ -1,0 +1,40 @@
+body {
+  font: 1rem sans-serif;
+}
+table {
+  border-collapse: collapse;
+}
+caption {
+  caption-side: top;
+  padding: 1rem;
+  border: 2px solid #0000001e;
+  border-bottom: none;
+  background-color: #00ffc335;
+  font-weight: bold;
+}
+th,
+td {
+  padding: 1rem;
+  text-align: left;
+}
+th {
+  background-color: #1eff004f;
+}
+tr {
+  border: 2px solid #0000001e;
+  background-color: #33ff0023;
+  transition: 0.25s;
+}
+
+tr:nth-child(1) {
+  background-color: #00ff1a08;
+}
+tr:nth-child(3) {
+  background-color: #00ff1a08;
+}
+/* tfoot tr {
+  background-color: #00ff1a08;
+} */
+tr:hover {
+  background-color: #00ff2a3d;
+}
