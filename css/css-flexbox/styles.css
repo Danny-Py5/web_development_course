@@ -3,55 +3,22 @@
   padding: 0;
   box-sizing: border-box;
 }
-/* section {
+
+.container {
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
 
-  height: 500px;
-  background-color: green;
+  /* padding: 1rem; */
+  background-color: pink;
+  height: 400px;
 }
-div {
-  width: 4000px;
+.box {
+  flex-grow: 1;
+
+  /* width: 100px; */
   height: 100px;
-  background-color: lightcoral;
-  flex-grow: 1;
-} */
-
-.testimonials {
-  padding: 1rem;
-  font: 1rem sans-serif;
-  background-color: rgba(212, 212, 212, 0.255);
-  line-height: 1.5;
-  color: rgb(87, 87, 87);
-}
-.testimonial-h2,
-.testimonial-p {
-  text-align: center;
-}
-.testimonial-h2 {
-  color: black;
-}
-.testimonial-p {
-  margin-bottom: 1rem;
-}
-.client-says {
-  color: rgb(40, 40, 255);
-}
-
-.testimonials-container {
-  display: flex;
-  gap: 20px;
-}
-
-.testimonial-card {
-  flex-grow: 1;
-  background-color: #fff;
-  padding: 0.8rem;
-
-  border-radius: 0.8rem;
-}
-.name {
-  margin-top: 1rem;
+  background-color: green;
 }
