@@ -3,58 +3,20 @@
   padding: 0;
   box-sizing: border-box;
 }
-html {
-  background-color: white;
-}
 
 body {
-  font: 1rem sans-serif;
-  height: 100vh;
-  transition: 1s;
-}
-.text-center {
-  text-align: center;
-}
-.testimonies-container {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: 1rem;
-  max-width: 1000px;
-  margin: auto;
-  margin-top: 50px;
-}
-.testimonial-card {
-  background-color: aliceblue;
-  padding: 0.8rem;
-  flex: 1;
-  flex-basis: 250px;
-  border-radius: 1rem;
+  font: 2rem sans-serif;
+  background-color: orange;
 }
 
-@media (max-width: 781px) {
-  .last-card {
-    flex-grow: 0;
-    flex-basis: 300px;
-  }
-}
-@media (max-width: 512px) {
-  .last-card {
-    flex-grow: 1;
-  }
-  .text-center {
-    text-align: left;
-  }
-}
-
-/* @media (max-width: 700px) {
+@media (max-width: 800px) {
   body {
     background-color: green;
   }
 }
-
 @media (max-width: 500px) {
   body {
-    background-color: black;
+    background-color: red;
+    font: 1rem cursive;
   }
-} */
+}
