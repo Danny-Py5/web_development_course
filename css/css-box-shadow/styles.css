@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font: 1rem system-ui;
+}
+.box-shadow-example {
+  width: 200px;
+  height: 200px;
+  margin: auto;
+  margin-top: 60px;
+  padding: 1rem;
+  border-radius: 1.5rem;
+  border: 2px solid rgb(255, 224, 224);
+  background-color: rgb(255, 152, 152);
+  /* box-shadow: 10px 30px 90px rgba(186, 186, 186, 0.588); */
+  transition: 0.25s;
+}
+.box-shadow-example:hover {
+  box-shadow: 10px 30px 90px rgba(186, 186, 186, 0.588);
+}
+button {
+  font: inherit;
+  margin: auto;
+  display: block;
+  margin-top: 2rem;
+  border-radius: 1rem;
+  border: none;
+  font-weight: bold;
+  padding: 1rem 2.5rem;
+  transition: 0.5s;
+  border: 2px solid rgb(255, 255, 255);
+}
+button:hover {
+  cursor: pointer;
+  box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.257);
+}
