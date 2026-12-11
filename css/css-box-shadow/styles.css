@@ -6,34 +6,36 @@
 body {
   font: 1rem system-ui;
 }
-.box-shadow-example {
-  width: 200px;
-  height: 200px;
-  margin: auto;
-  margin-top: 60px;
+
+.box {
   padding: 1rem;
-  border-radius: 1.5rem;
-  border: 2px solid rgb(255, 224, 224);
-  background-color: rgb(255, 152, 152);
-  /* box-shadow: 10px 30px 90px rgba(186, 186, 186, 0.588); */
+  width: 200px;
+  background-color: pink;
+  margin: auto;
+  margin-top: 50px;
+  border-radius: 1rem;
+
+  /* box-shadow: -30px 50px 30px #00912b7d; */
+}
+.box-2 {
+  margin-top: 100px;
   transition: 0.25s;
 }
-.box-shadow-example:hover {
-  box-shadow: 10px 30px 90px rgba(186, 186, 186, 0.588);
+.box-2:hover {
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.308);
 }
+
 button {
   font: inherit;
-  margin: auto;
   display: block;
-  margin-top: 2rem;
+  margin: auto;
+  margin-top: 2.5rem;
+  padding: 1rem 2rem;
+  border: 2px solid white;
   border-radius: 1rem;
-  border: none;
-  font-weight: bold;
-  padding: 1rem 2.5rem;
-  transition: 0.5s;
-  border: 2px solid rgb(255, 255, 255);
+  transition: 0.25s;
+  cursor: pointer;
 }
 button:hover {
-  cursor: pointer;
-  box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.257);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.397);
 }
