@@ -5,35 +5,33 @@
   box-sizing: border-box;
 }
 
-/* || GLOBAL STYLES || */
 html {
   scroll-behavior: smooth;
 }
+
+/* || GENERAL STYLES */
 body {
   font: clamp(0.9rem, 3vw, 1.2rem) system-ui;
-  line-height: 1.7;
   padding: 0 1rem;
 }
 p,
 li {
-  color: #4d4c4c;
-  transition: 0.25s;
+  line-height: 1.7;
+  color: rgb(100, 95, 95);
+  transition: font-size 0.25s;
+}
+p {
+  margin-bottom: 1rem;
 }
 h1,
 h2,
 h3,
 h4,
-p {
+h5 {
   margin-bottom: 1rem;
 }
-h1 {
-  font-size: clamp(2rem, 4vw, 2.5rem);
-}
-h2 {
-  font-size: clamp(1.5rem, 4vw, 2.3rem);
-}
 span {
-  color: #0f64e3;
+  color: rgb(14, 77, 226);
 }
 button,
 input,
@@ -41,45 +39,48 @@ textarea {
   font: inherit;
 }
 
+.link-button {
+  text-decoration: none;
+  display: inline-block;
+}
+
 button,
 .link-button {
-  padding: 0.5rem 1.5rem;
+  padding: 1rem 2rem;
   border: none;
-  border-radius: 1.5rem;
-  background-color: #0f64e3;
+  border-radius: 2rem;
+  background-color: rgb(14, 77, 226);
   color: white;
   font-weight: 500;
-  box-shadow: 0 10px 20px #0000001c;
   transition: 0.25s;
   cursor: pointer;
 }
-.link-button {
-  text-decoration: none;
-  /* padding: 0.7rem 2rem; */
-  display: inline-block;
-}
 button:hover,
 .link-button:hover {
-  background-color: rgb(14, 88, 199);
-  box-shadow: 0 5px 20px #00000056;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.196);
+  background-color: rgb(12, 65, 188);
+  transform: translateY(-3px);
 }
 button:active,
 .link-button:active {
   transform: scale(0.95);
 }
+
 input,
 textarea {
-  border-radius: 6px;
   border: 1px solid rgba(0, 0, 0, 0.141);
+  border-radius: 6px;
   padding: 0.5rem;
+  width: 100%;
   font-size: 1rem;
 }
 input:focus,
 textarea:focus {
-  border-color: #0f64e3;
-  outline: 5px solid rgba(220, 246, 255, 0.506);
+  outline: 5px solid aliceblue;
+  border-color: rgb(14, 77, 226);
 }
 label {
-  font-weight: 400;
   font-size: 1rem;
+  margin-bottom: 0.5rem;
+  display: inline-block;
 }
