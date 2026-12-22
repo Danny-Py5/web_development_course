@@ -98,7 +98,7 @@ header a:focus {
   right: -100px;
 }
 
-/* || About Section */
+/* || About section */
 .about {
   padding: 96px 16px 80px;
 }
@@ -106,50 +106,49 @@ header a:focus {
   max-width: 1100px;
   margin: auto;
 }
-.about-flex {
+.about-content {
   display: flex;
-  gap: 64px;
+  gap: 48px;
   align-items: center;
 }
-.flex-item {
-  flex: 1;
+.about-content-item {
   /* background-color: gold; */
+  flex: 1;
 }
-.about ul {
-  margin-top: 32px;
+.about-content .about-content-item:nth-child(2) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 80px;
+  background-color: rgba(168, 191, 211, 0.271);
+  border-radius: 1rem;
+  height: 250px;
+}
+.about-description {
+  margin: 2rem 0;
 }
 .about ul li {
   margin-bottom: 1rem;
 }
-.flex-item:nth-child(2) {
-  background-color: rgba(42, 106, 255, 0.107);
-  border-radius: 1rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 100px;
-  height: 250px;
-}
 #stats {
   display: flex;
-  /* background-color: red; */
-  margin: 32px 0;
   gap: 24px;
+  /* background-color: red; */
+  margin: 1.5rem 0 1rem;
 }
-#stats div {
+.stats-item {
   flex: 1;
-  text-align: center;
-  border: 2px solid rgba(213, 236, 255, 0.323);
-  /* border: 2px solid grey; */
+  border: 2px solid rgba(182, 194, 205, 0.14);
   border-radius: 1rem;
-  padding: 28px 0.8rem;
+  text-align: center;
+  padding: 2rem 0;
 }
-#stats div h3 {
-  font-size: 2rem;
+.stats-item h3 {
   color: rgb(14, 77, 226);
-  margin-bottom: 5px;
+  font-size: 2rem;
+  margin-bottom: 0;
 }
-#stats div p {
+.stats-item p {
   margin-bottom: 0;
   font-size: 0.9rem;
 }
