@@ -8,6 +8,10 @@
 html {
   scroll-behavior: smooth;
 }
+/* UTILITY CLASSES */
+.center-text {
+  text-align: center;
+}
 
 /* || GENERAL STYLES */
 body {
