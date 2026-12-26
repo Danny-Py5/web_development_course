@@ -235,3 +235,72 @@ header a:focus {
 .team-member-role {
   font-size: 0.9rem;
 }
+/* || Testimonies Section */
+.testimonies {
+  background-color: rgba(240, 248, 255, 0.444);
+  padding: 96px 16px 80px;
+}
+.testimonies-content-wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+.testimonies-container {
+  display: flex;
+  gap: 32px;
+  margin-top: 2rem;
+}
+.testimony-card {
+  padding: 1rem;
+  padding-left: 2rem;
+  background-color: white;
+  border: 2px solid rgba(199, 199, 199, 0.178);
+  border-radius: 1rem;
+  font-size: 1rem;
+  position: relative;
+}
+.testimony-card::before {
+  content: "''";
+  position: absolute;
+  left: 5px;
+  top: 0;
+  font-size: 60px;
+  font-family: serif;
+  color: rgb(140, 201, 254);
+}
+.testimony-author {
+  margin-bottom: 0;
+  color: black;
+}
+.testimony-author b {
+  font-weight: 500;
+}
+/* || Contact Section */
+.contact {
+  padding: 96px 16px 80px;
+}
+.contact-content-wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+.contact-container {
+  display: flex;
+  gap: 32px;
+  /* background-color: red; */
+  margin-top: 2rem;
+}
+.contact-container-item {
+  flex: 1;
+}
+.contact-h3 {
+  font-weight: 500;
+}
+
+.contact form {
+  border: 2px solid rgba(221, 221, 221, 0.265);
+  border-radius: 1rem;
+  padding: 32px;
+}
+.form-submit-button {
+  width: 100%;
+  margin-top: 1.5rem;
+}

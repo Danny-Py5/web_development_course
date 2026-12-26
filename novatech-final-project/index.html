@@ -214,92 +214,110 @@
         </div>
       </section>
 
-      <section id="testimonies">
-        <h2>What our <span>Clients say</span></h2>
-        <p>Real feedback from real people we've worked with.</p>
+      <section class="testimonies" id="testimonies">
+        <div class="testimonies-content-wrapper">
+          <h2 class="center-text">What our <span>Clients say</span></h2>
+          <p class="center-text">
+            Real feedback from real people we've worked with.
+          </p>
 
-        <section>
-          <div>
-            <p>
-              <i
-                >NovaTech transformed our outdated website into a modern, fast
-                platform. Our sales increased by 40% within three months.</i
-              >
-            </p>
-            <p>&mdash; James Otun, CEO of TechGrowth</p>
-          </div>
+          <section class="testimonies-container">
+            <div class="testimony-card">
+              <p>
+                <i
+                  >NovaTech transformed our outdated website into a modern, fast
+                  platform. Our sales increased by 40% within three months.</i
+                >
+              </p>
+              <p class="testimony-author">
+                <b>&mdash; James Otun, CEO of TechGrowth</b>
+              </p>
+            </div>
 
-          <div>
-            <p>
-              <i>
-                The team at NovaTech is incredibly professional and easy to work
-                with. They truly care about delivering quality work.
-              </i>
-            </p>
+            <div class="testimony-card">
+              <p>
+                <i>
+                  The team at NovaTech is incredibly professional and easy to
+                  work with. They truly care about delivering quality work.
+                </i>
+              </p>
 
-            <p>&mdash; Grace Williams, Founder of Graceful Designs</p>
-          </div>
+              <p class="testimony-author">
+                <b>&mdash; Grace Williams, Founder of Graceful Designs</b>
+              </p>
+            </div>
 
-          <div>
-            <p>
-              <i
-                >We needed a mobile app fast and NovaTech delivered ahead of
-                schedule. Highly recommended for any digital project.</i
-              >
-            </p>
-            <p>&mdash; David Kim, CTO of AppVentures</p>
-          </div>
-        </section>
+            <div class="testimony-card">
+              <p>
+                <i
+                  >We needed a mobile app fast and NovaTech delivered ahead of
+                  schedule. Highly recommended for any digital project.</i
+                >
+              </p>
+              <p class="testimony-author">
+                <b> &mdash; David Kim, CTO of AppVentures</b>
+              </p>
+            </div>
+          </section>
+        </div>
       </section>
 
-      <section id="contact">
-        <h2>Get in <span>Touch</span></h2>
-        <p>Have a project in mind? Let's talk about how we can help you.</p>
+      <section class="contact" id="contact">
+        <div class="contact-content-wrapper">
+          <h2 class="center-text">Get in <span>Touch</span></h2>
+          <p class="center-text">
+            Have a project in mind? Let's talk about how we can help you.
+          </p>
 
-        <section>
-          <h3>Let's build something great together.</h3>
-          <p>Reach out to us and we'll get back to you within 24 hours.</p>
+          <div class="contact-container">
+            <section class="contact-container-item">
+              <h3 class="contact-h3">Let's build something great together.</h3>
+              <p>Reach out to us and we'll get back to you within 24 hours.</p>
 
-          <div>
-            <p>📍Lagos, Nigeria</p>
-            <p>📧hello@novatech.com</p>
-            <p>📞+234 800 000 0000</p>
+              <div>
+                <p>📍Lagos, Nigeria</p>
+                <p>📧hello@novatech.com</p>
+                <p>📞+234 800 000 0000</p>
+              </div>
+            </section>
+
+            <form class="contact-container-item" action="">
+              <label for="fullName">Full Name</label> <br />
+              <input
+                type="text"
+                name="fullName"
+                required
+                placeholder="Daniel Fatokun"
+                id="fullName"
+              />
+              <br /><br />
+
+              <label for="email">Email Address</label> <br />
+              <input
+                type="email"
+                name="email"
+                required
+                placeholder="daniel@example.com"
+                id="email"
+              /><br />
+              <br />
+
+              <label for="">Message</label> <br />
+              <textarea
+                name="message"
+                id="message"
+                required
+                rows="4"
+                cols="30"
+                placeholder="Tell us about your project"
+              ></textarea>
+              <br />
+              <button class="form-submit-button" type="submit">
+                Send Message
+              </button>
+            </form>
           </div>
-        </section>
-
-        <form action="">
-          <label for="fullName">Full Name</label> <br />
-          <input
-            type="text"
-            name="fullName"
-            required
-            placeholder="Daniel Fatokun"
-            id="fullName"
-          />
-          <br /><br />
-
-          <label for="email">Email Address</label> <br />
-          <input
-            type="email"
-            name="email"
-            required
-            placeholder="daniel@example.com"
-            id="email"
-          /><br />
-          <br />
-
-          <label for="">Message</label> <br />
-          <textarea
-            name="message"
-            id="message"
-            required
-            rows="4"
-            cols="30"
-            placeholder="Tell us about your project"
-          ></textarea>
-          <br />
-          <button type="submit">Send Message</button>
-        </form>
+        </div>
       </section>
 
       <section id="startProject">
