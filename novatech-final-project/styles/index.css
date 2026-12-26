@@ -19,6 +19,11 @@ body {
   font: clamp(0.9rem, 3vw, 1.2rem) system-ui;
   padding: 0 1rem;
 }
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 p,
 li {
   line-height: 1.7;
@@ -38,6 +43,7 @@ h5 {
 span {
   color: rgb(14, 77, 226);
 }
+
 button,
 input,
 textarea {
